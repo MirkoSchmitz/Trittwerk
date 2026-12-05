@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.59.0",
+    "version": "2.60.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.59.0.twupdate",
-    "sha256": "aec497287704671ce25707f4a148598e0700a8af3705731a1e3bb56dee81a74e",
-    "notes": "Neue Hinweise mit Rückgängig, Schalter statt Häkchen, „Gespeichert“-Rückmeldung",
-    "date": "2026-12-05T23:13:33.545Z"
+    "file": "TrittWerk-Update-2.60.0.twupdate",
+    "sha256": "c2d091803584c8d270c56256fa7d2fd16949cb2be0a95b5f62c31f907ea15ae3",
+    "notes": "Schönere Eingabefelder, Einstellungen mit Symbolen und besser aufgeteilt, einheitliche Symbole",
+    "date": "2026-12-05T23:42:02.976Z"
   },
   "app": {
     "version": "1.3.0",
