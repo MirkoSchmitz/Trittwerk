@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.58.0",
+    "version": "2.59.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.58.0.twupdate",
-    "sha256": "303ba038ea2438670286447d3cf05ba7006357ca922e82ff1a788c6193575f8e",
-    "notes": "Schönere Update-Rückmeldung: Karte unter dem Update-Knopf",
-    "date": "2026-12-05T22:49:15.451Z"
+    "file": "TrittWerk-Update-2.59.0.twupdate",
+    "sha256": "aec497287704671ce25707f4a148598e0700a8af3705731a1e3bb56dee81a74e",
+    "notes": "Neue Hinweise mit Rückgängig, Schalter statt Häkchen, „Gespeichert“-Rückmeldung",
+    "date": "2026-12-05T23:13:33.545Z"
   },
   "app": {
     "version": "1.3.0",
