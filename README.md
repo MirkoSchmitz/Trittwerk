@@ -7,4 +7,4 @@ Rollentrainer-App (Workouts im ERG-Modus, Berge, Rundstrecken, virtuelle Gänge,
 **Desktop-App (Windows):** Installer unter [Releases](https://github.com/mirkoschmitz/Trittwerk/releases/latest) herunterladen und ausführen. Ab Programm 1.3.0 sucht die App bei jedem Start
 selbst nach Updates und lädt neue Versionen automatisch.
 
-Aktuelle Oberfläche: 2.51.0 – Automatische Updates (ab Programm 1.3.0).
+Aktuelle Oberfläche: 2.53.0 – Konto selbst anlegen mit Einladungscode von Mirko
