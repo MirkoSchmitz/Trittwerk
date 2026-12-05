@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.55.0",
+    "version": "2.56.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.55.0.twupdate",
-    "sha256": "67308c643b69124403fa442628a6f624f21552743c813f7dd7fcf012847a5099",
-    "notes": "Schalter „Vorabversionen bekommen“ (Updates sofort, öffentlich erst nach Freigabe)",
-    "date": "2026-12-05T22:34:48.776Z"
+    "file": "TrittWerk-Update-2.56.0.twupdate",
+    "sha256": "a610100d6cadfef16a50b0001936639914151af69d11e79ea35a88359f5a2128",
+    "notes": "Weitere Fahrer entfernen (✕ unter Einstellungen → Fahrer)",
+    "date": "2026-12-05T22:41:25.563Z"
   },
   "app": {
     "version": "1.3.0",
