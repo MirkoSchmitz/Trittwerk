@@ -1,0 +1,15 @@
+{
+  "ui": {
+    "version": "2.51.0",
+    "minShell": 2,
+    "file": "TrittWerk-Update-2.51.0.twupdate",
+    "sha256": "18de8cd8890c09470dec26946b6d1b2161118e9a0c4911e88b9fcacd4eb7b3d1",
+    "notes": "Automatische Updates (ab Programm 1.3.0).",
+    "date": "2026-12-05T20:35:17.641Z"
+  },
+  "app": {
+    "version": "1.3.0",
+    "url": "https://github.com/mirkoschmitz/Trittwerk/releases/latest",
+    "notes": "Neues Programm: Installer unter „Releases“ herunterladen und ausführen. Fahrten und Einstellungen bleiben."
+  }
+}
