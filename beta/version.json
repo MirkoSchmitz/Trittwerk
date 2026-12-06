@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.65.1",
+    "version": "2.65.2",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.65.1.twupdate",
-    "sha256": "25b93ca14196c45d68500c28173e634be182276eb14ddd8bfdf46e7f7fbb07fd",
-    "notes": "Fahrer blenden weich aus, keine schwarzen Schatten-Flecken mehr, Ergebnisliste mit Zielzeit und Rückstand",
-    "date": "2026-12-06T10:25:03.817Z"
+    "file": "TrittWerk-Update-2.65.2.twupdate",
+    "sha256": "207723d33729d346887d26b4c30699c6a3c9e2c4fb70bdcf6ab669e1f781cfb6",
+    "notes": "Bestenliste mit allen Fahrten, Karte in der Auswertung entfernt",
+    "date": "2026-12-06T10:33:06.924Z"
   },
   "app": {
     "version": "1.3.0",
