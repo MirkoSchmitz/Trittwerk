@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.61.0",
+    "version": "2.62.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.61.0.twupdate",
-    "sha256": "e7b82cda85a8b51e7d6331d2b3fa89781ad2fbd26fc464f28629fbbb32ec52b2",
-    "notes": "Feldberg ab Königstein für alle, Knöpfe mit mehr Kontrast, Konfigurator klarer",
-    "date": "2026-12-06T08:18:19.608Z"
+    "file": "TrittWerk-Update-2.62.0.twupdate",
+    "sha256": "c926807124e6b8224d2739ac94962cdb00b38eb2b188b26eae233474b1b3394d",
+    "notes": "Gemeinsam fahren ohne Code: sehen wer online ist, einladen, anstupsen",
+    "date": "2026-12-06T08:37:34.821Z"
   },
   "app": {
     "version": "1.3.0",
