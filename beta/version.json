@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.60.0",
+    "version": "2.61.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.60.0.twupdate",
-    "sha256": "c2d091803584c8d270c56256fa7d2fd16949cb2be0a95b5f62c31f907ea15ae3",
-    "notes": "Schönere Eingabefelder, Einstellungen mit Symbolen und besser aufgeteilt, einheitliche Symbole",
-    "date": "2026-12-05T23:42:02.976Z"
+    "file": "TrittWerk-Update-2.61.0.twupdate",
+    "sha256": "e7b82cda85a8b51e7d6331d2b3fa89781ad2fbd26fc464f28629fbbb32ec52b2",
+    "notes": "Feldberg ab Königstein für alle, Knöpfe mit mehr Kontrast, Konfigurator klarer",
+    "date": "2026-12-06T08:18:19.608Z"
   },
   "app": {
     "version": "1.3.0",
