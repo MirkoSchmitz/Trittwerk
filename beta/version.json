@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.64.1",
+    "version": "2.65.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.64.1.twupdate",
-    "sha256": "c72e7ffe1b6c295a216bc142e83ad3c743c228027e86c8de65cdec9ed123a0d8",
-    "notes": "Profil speichern mit deutlicher Bestätigung",
-    "date": "2026-12-06T09:56:15.989Z"
+    "file": "TrittWerk-Update-2.65.0.twupdate",
+    "sha256": "73caf9216100b63a7fa0bf6fd13ad8e02d95c9692a368bcfd4bab846750fa089",
+    "notes": "Paket Rennen: neue Rennanzeige, Rennliste mit allen Fahrern, Ergebnisliste im F1-Stil, FTP-Herkunft",
+    "date": "2026-12-06T10:09:05.348Z"
   },
   "app": {
     "version": "1.3.0",
