@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.66.0",
+    "version": "2.67.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.66.0.twupdate",
-    "sha256": "1a6bf89f58a1625e35e1365f7c7ab854c6d2e1086bc39201d4b34be1f0cbddce",
-    "notes": "Chat mit Freunden, Gruppenchat im Raum, Schnellnachrichten in der gemeinsamen Fahrt; genauere Sektorzeiten",
-    "date": "2026-12-06T10:54:18.672Z"
+    "file": "TrittWerk-Update-2.67.0.twupdate",
+    "sha256": "00a4bf50dd2538e302c9b4f74a14c3f62bf265e767f398e29768bab109fc0aa5",
+    "notes": "Chat-Knopf unten rechts, Admin-Modus",
+    "date": "2026-12-06T13:37:27.315Z"
   },
   "app": {
     "version": "1.3.0",
