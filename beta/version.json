@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.64.0",
+    "version": "2.64.1",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.64.0.twupdate",
-    "sha256": "3f1b4066687733342b1a4e2b9d4271349b0d325d73edb0a5277cb000e1abdfe2",
-    "notes": "Profil speichert sofort, „Fahrer hinzufügen“ mit Abbrechen",
-    "date": "2026-12-06T09:47:46.621Z"
+    "file": "TrittWerk-Update-2.64.1.twupdate",
+    "sha256": "c72e7ffe1b6c295a216bc142e83ad3c743c228027e86c8de65cdec9ed123a0d8",
+    "notes": "Profil speichern mit deutlicher Bestätigung",
+    "date": "2026-12-06T09:56:15.989Z"
   },
   "app": {
     "version": "1.3.0",
