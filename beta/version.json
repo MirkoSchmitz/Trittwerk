@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.63.0",
+    "version": "2.64.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.63.0.twupdate",
-    "sha256": "479cf690b536c1bba525907ac728b7b42fd9fbbd7a0f6fae30715ed107c5082f",
-    "notes": "Große Einladung, Bestenliste mit Podest, Sprachwahl und FTP-Hilfe in der Einführung, Grafikfehler behoben",
-    "date": "2026-12-06T09:36:38.256Z"
+    "file": "TrittWerk-Update-2.64.0.twupdate",
+    "sha256": "3f1b4066687733342b1a4e2b9d4271349b0d325d73edb0a5277cb000e1abdfe2",
+    "notes": "Profil speichert sofort, „Fahrer hinzufügen“ mit Abbrechen",
+    "date": "2026-12-06T09:47:46.621Z"
   },
   "app": {
     "version": "1.3.0",
