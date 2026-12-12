@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.53.0",
+    "version": "2.69.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.53.0.twupdate",
-    "sha256": "9973b9d5902e9279f4e45dfec806e13c273f51abaa6bc4cd4157b23a689a4d5b",
-    "notes": "Konto selbst anlegen mit Einladungscode von Mirko",
-    "date": "2026-12-05T21:38:55.505Z"
+    "file": "TrittWerk-Update-2.69.0.twupdate",
+    "sha256": "07fe4192264d39299b7611d43cbcec023fc7f12f4b15687d3e3996b33008f39d",
+    "notes": "Neu: Chat, Online-Einladungen, neue Renn- und Fahranzeige, Bestenliste mit allen Fahrten, Großer Feldberg (Königstein)",
+    "date": "2026-12-12T10:50:54.743Z"
   },
   "app": {
     "version": "1.3.0",
