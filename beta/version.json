@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.71.0",
+    "version": "2.72.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.71.0.twupdate",
-    "sha256": "b450a5ed860e0fa52921a9d8c15ce3e03b253fe1aa6adabea0e1d5b6df90f123",
-    "notes": "Bestenliste für Seeufer, Hügelland und Taunus (schnellste Runde, auch aus früheren Fahrten)",
-    "date": "2026-12-13T20:28:07.867Z"
+    "file": "TrittWerk-Update-2.72.0.twupdate",
+    "sha256": "e49d87c2c60c1913d45200f42115683593e4f196a5469ededfce1afe15e67cd7",
+    "notes": "Watt und W/kg der Mitfahrer, Gruppenchat im Rennen, großes Anstups-Fenster, Start/Pause auf Zwift-Taste, Schalttasten ändern im ERG-Workout die Intensität",
+    "date": "2026-12-13T21:53:49.502Z"
   },
   "app": {
     "version": "1.3.0",
