@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.80.0",
+    "version": "2.80.1",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.80.0.twupdate",
-    "sha256": "11d02ce7c89e9fc4cf1caf5d26dace1770591e8702a44092426f7367938f335a",
+    "file": "TrittWerk-Update-2.80.1.twupdate",
+    "sha256": "ef275c35419ec689dd1bba52a50e5b0df95ed7babd0df89b3060ab88d2b5f182",
     "notes": "Die Fahrzeit läuft jetzt auch richtig mit, wenn die App im Hintergrund ist.",
-    "date": "2026-12-14T19:20:48.217Z"
+    "date": "2026-12-14T19:43:16.318Z"
   },
   "app": {
     "version": "1.3.0",
