@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.74.0",
+    "version": "2.75.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.74.0.twupdate",
-    "sha256": "5e947b7728c08ce2baffa36c3d88a2b957f749b9d27ce4e15b2e838295809e04",
-    "notes": "Aktivitäten: Alle und Meine, Fahrten der Freunde mit Details und „Stark“",
-    "date": "2026-12-14T07:55:26.380Z"
+    "file": "TrittWerk-Update-2.75.0.twupdate",
+    "sha256": "eec86cd75e48c6a1de66d5ee5280516092d6795e1199d9b3620aa9e6e9412882",
+    "notes": "Speicherort der Fahrten jetzt in den Einstellungen",
+    "date": "2026-12-14T08:21:04.218Z"
   },
   "app": {
     "version": "1.3.0",
