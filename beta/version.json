@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.80.2",
+    "version": "2.81.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.80.2.twupdate",
-    "sha256": "0addc18e2d3de4a1ad088d69d4b4a9913f08f8299cdad180c7bcc531f1ca3e59",
-    "notes": "Die Fahrzeit läuft jetzt auch richtig mit, wenn die App im Hintergrund ist.",
-    "date": "2026-12-14T20:12:13.858Z"
+    "file": "TrittWerk-Update-2.81.0.twupdate",
+    "sha256": "d97ca678286d4166a3ad2b9e1aec08ae188883532f342c5d05d06970d568a27f",
+    "notes": "Die Fahrzeit läuft jetzt auch im Hintergrund richtig mit. Der Zwift Click bleibt besser verbunden, verbindet nach Abbrüchen selbst neu und sagt Bescheid, wenn Zwift ihn gesperrt hat.",
+    "date": "2026-12-14T21:38:26.428Z"
   },
   "app": {
     "version": "1.3.0",
