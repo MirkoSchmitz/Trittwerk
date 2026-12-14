@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.73.0",
+    "version": "2.74.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.73.0.twupdate",
-    "sha256": "b64aa63dd350886fa661d96b56df638bfbd5c484439ef81ad1784090f6348501",
-    "notes": "Bestenliste: mit Freunden zuerst, Fahrten stehen immer drin (Schalter und ✕ entfernt)",
-    "date": "2026-12-14T07:25:45.561Z"
+    "file": "TrittWerk-Update-2.74.0.twupdate",
+    "sha256": "5e947b7728c08ce2baffa36c3d88a2b957f749b9d27ce4e15b2e838295809e04",
+    "notes": "Aktivitäten: Alle und Meine, Fahrten der Freunde mit Details und „Stark“",
+    "date": "2026-12-14T07:55:26.380Z"
   },
   "app": {
     "version": "1.3.0",
