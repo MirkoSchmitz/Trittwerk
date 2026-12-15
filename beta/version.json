@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.83.1",
+    "version": "2.84.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.83.1.twupdate",
-    "sha256": "179ab9f57fc461c2954dcd5aaf4a41084931b09bbcf7cd88fa3e6a02877f6564",
-    "notes": "Der Zwift Click schläft nicht mehr ein: Nach 45 Sekunden ohne Tastendruck startet TrittWerk ihn kurz neu und verbindet sich gleich wieder. Bitte die Hälfte mit + und B nutzen.",
-    "date": "2026-12-15T20:32:42.754Z"
+    "file": "TrittWerk-Update-2.84.0.twupdate",
+    "sha256": "7fd8400bb7092ccf5095a72cc849273b92fe1b4dfe6dacdc3e2da65ca6bcf2f1",
+    "notes": "Zwift Click: + und B schalten jetzt ohne Anlernen, weitere Tasten lassen sich belegen. Nach 45 Sekunden Ruhe wird der Click kurz neu gestartet, damit er nicht einschläft.",
+    "date": "2026-12-15T20:42:29.006Z"
   },
   "app": {
     "version": "1.3.0",
