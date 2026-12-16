@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.85.0",
+    "version": "2.86.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.85.0.twupdate",
-    "sha256": "51bc767458acda9ce53bcb82aa0ac98c544bc8a712f82ff2649ac112aeca3a02",
-    "notes": "Zwift Click: + und B schalten ohne Anlernen, das Fenster ist übersichtlicher und zeigt die Tastenbelegung. Nach 45 Sekunden Ruhe wird der Click kurz neu gestartet, damit er nicht einschläft.",
-    "date": "2026-12-15T21:11:38.904Z"
+    "file": "TrittWerk-Update-2.86.0.twupdate",
+    "sha256": "a6c35a5eae37108432c1dfbbd484fb09119258975f3430b9d12eb332405216e4",
+    "notes": "Pfeiltasten schalten, P = Start/Pause",
+    "date": "2026-12-16T07:40:29.889Z"
   },
   "app": {
     "version": "1.3.0",
