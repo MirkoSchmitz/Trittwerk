@@ -1,11 +1,11 @@
 {
   "ui": {
-    "version": "2.86.0",
+    "version": "2.87.0",
     "minShell": 2,
-    "file": "TrittWerk-Update-2.86.0.twupdate",
-    "sha256": "a6c35a5eae37108432c1dfbbd484fb09119258975f3430b9d12eb332405216e4",
-    "notes": "Pfeiltasten schalten, P = Start/Pause",
-    "date": "2026-12-16T07:40:29.889Z"
+    "file": "TrittWerk-Update-2.87.0.twupdate",
+    "sha256": "c0a354ca67006f8f83525cab73aad75ee75b8eb982f23cb14330c485e0d62fb9",
+    "notes": "BikeControl-Anzeige in Verbindungen",
+    "date": "2026-12-16T16:56:21.184Z"
   },
   "app": {
     "version": "1.3.0",
